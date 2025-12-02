@@ -1,0 +1,517 @@
+{
+  "2025": [
+    {
+      "license": "CC-BY-SA-4.0",
+      "total": 57,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "CC BY-SA",
+      "total": 49,
+      "rank": 2,
+      "previous_rank": 2,
+      "direction": "same"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "total": 42,
+      "rank": 3,
+      "previous_rank": 3,
+      "direction": "same"
+    },
+    {
+      "license": "GPL-3.0-or-later",
+      "total": 23,
+      "rank": 4,
+      "previous_rank": 4,
+      "direction": "same"
+    },
+    {
+      "license": "Other",
+      "total": 21,
+      "rank": 5,
+      "previous_rank": 5,
+      "direction": "same"
+    },
+    {
+      "license": "CERN-OHL-P-2.0",
+      "total": 17,
+      "rank": 6,
+      "previous_rank": 10,
+      "direction": "up"
+    },
+    {
+      "license": "CERN-OHL-S-2.0",
+      "total": 13,
+      "rank": 7,
+      "previous_rank": 6,
+      "direction": "down"
+    },
+    {
+      "license": "GPL-3.0-only",
+      "total": 7,
+      "rank": 8,
+      "previous_rank": 8,
+      "direction": "same"
+    },
+    {
+      "license": "CERN-OHL-W-2.0",
+      "total": 6,
+      "rank": 9,
+      "previous_rank": 12,
+      "direction": "up"
+    },
+    {
+      "license": "CC 0",
+      "total": 4,
+      "rank": 10,
+      "previous_rank": 13,
+      "direction": "up"
+    },
+    {
+      "license": "MIT",
+      "total": 4,
+      "rank": 11
+    },
+    {
+      "license": "CC BY",
+      "total": 3,
+      "rank": 12,
+      "previous_rank": 7,
+      "direction": "down"
+    },
+    {
+      "license": "GPL",
+      "total": 3,
+      "rank": 13,
+      "previous_rank": 11,
+      "direction": "down"
+    },
+    {
+      "license": "CC0-1.0",
+      "total": 2,
+      "rank": 14,
+      "previous_rank": 9,
+      "direction": "down"
+    }
+  ],
+  "2020": [
+    {
+      "license": "CC BY-SA",
+      "total": 844,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "CC BY",
+      "total": 60,
+      "rank": 2,
+      "previous_rank": 3,
+      "direction": "up"
+    },
+    {
+      "license": "Other",
+      "total": 44,
+      "rank": 3,
+      "previous_rank": 2,
+      "direction": "down"
+    },
+    {
+      "license": "CC 0",
+      "total": 8,
+      "rank": 4,
+      "previous_rank": 4,
+      "direction": "same"
+    }
+  ],
+  "2022": [
+    {
+      "license": "CC BY-SA",
+      "total": 85,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "CC-BY-SA-4.0",
+      "total": 41,
+      "rank": 2
+    },
+    {
+      "license": "CC-BY-4.0",
+      "total": 28,
+      "rank": 3
+    },
+    {
+      "license": "Other",
+      "total": 23,
+      "rank": 4,
+      "previous_rank": 2,
+      "direction": "down"
+    },
+    {
+      "license": "CERN-OHL-S-2.0",
+      "total": 14,
+      "rank": 5,
+      "previous_rank": 5,
+      "direction": "same"
+    },
+    {
+      "license": "CC BY",
+      "total": 9,
+      "rank": 6,
+      "previous_rank": 3,
+      "direction": "down"
+    },
+    {
+      "license": "CERN-OHL-P-2.0",
+      "total": 6,
+      "rank": 7
+    },
+    {
+      "license": "GPL-3.0-or-later",
+      "total": 6,
+      "rank": 8
+    },
+    {
+      "license": "CERN-OHL-W-2.0",
+      "total": 5,
+      "rank": 9,
+      "previous_rank": 6,
+      "direction": "down"
+    },
+    {
+      "license": "CC0-1.0",
+      "total": 4,
+      "rank": 10
+    },
+    {
+      "license": "GPL",
+      "total": 3,
+      "rank": 11
+    },
+    {
+      "license": "GPL-3.0-only",
+      "total": 2,
+      "rank": 12
+    }
+  ],
+  "2021": [
+    {
+      "license": "CC BY-SA",
+      "total": 311,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "Other",
+      "total": 39,
+      "rank": 2,
+      "previous_rank": 3,
+      "direction": "up"
+    },
+    {
+      "license": "CC BY",
+      "total": 32,
+      "rank": 3,
+      "previous_rank": 2,
+      "direction": "down"
+    },
+    {
+      "license": "CC 0",
+      "total": 7,
+      "rank": 4,
+      "previous_rank": 4,
+      "direction": "same"
+    },
+    {
+      "license": "CERN-OHL-S-2.0",
+      "total": 2,
+      "rank": 5
+    },
+    {
+      "license": "CERN-OHL-W-2.0",
+      "total": 1,
+      "rank": 6
+    }
+  ],
+  "2023": [
+    {
+      "license": "CC BY-SA",
+      "total": 485,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "CC-BY-SA-4.0",
+      "total": 55,
+      "rank": 2,
+      "previous_rank": 2,
+      "direction": "same"
+    },
+    {
+      "license": "Other",
+      "total": 33,
+      "rank": 3,
+      "previous_rank": 4,
+      "direction": "up"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "total": 25,
+      "rank": 4,
+      "previous_rank": 3,
+      "direction": "down"
+    },
+    {
+      "license": "GPL-3.0-or-later",
+      "total": 17,
+      "rank": 5,
+      "previous_rank": 8,
+      "direction": "up"
+    },
+    {
+      "license": "CERN-OHL-S-2.0",
+      "total": 13,
+      "rank": 6,
+      "previous_rank": 5,
+      "direction": "down"
+    },
+    {
+      "license": "CC BY",
+      "total": 10,
+      "rank": 7,
+      "previous_rank": 6,
+      "direction": "down"
+    },
+    {
+      "license": "CC0-1.0",
+      "total": 8,
+      "rank": 8,
+      "previous_rank": 10,
+      "direction": "up"
+    },
+    {
+      "license": "GPL-3.0-only",
+      "total": 7,
+      "rank": 9,
+      "previous_rank": 12,
+      "direction": "up"
+    },
+    {
+      "license": "GPL",
+      "total": 6,
+      "rank": 10,
+      "previous_rank": 11,
+      "direction": "up"
+    },
+    {
+      "license": "CERN-OHL-P-2.0",
+      "total": 6,
+      "rank": 11,
+      "previous_rank": 7,
+      "direction": "down"
+    },
+    {
+      "license": "CC 0",
+      "total": 6,
+      "rank": 12
+    },
+    {
+      "license": "CERN-OHL-W-2.0",
+      "total": 1,
+      "rank": 13,
+      "previous_rank": 9,
+      "direction": "down"
+    }
+  ],
+  "2024": [
+    {
+      "license": "CC-BY-SA-4.0",
+      "total": 134,
+      "rank": 1,
+      "previous_rank": 2,
+      "direction": "up"
+    },
+    {
+      "license": "CC BY-SA",
+      "total": 90,
+      "rank": 2,
+      "previous_rank": 1,
+      "direction": "down"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "total": 17,
+      "rank": 3,
+      "previous_rank": 4,
+      "direction": "up"
+    },
+    {
+      "license": "GPL-3.0-or-later",
+      "total": 16,
+      "rank": 4,
+      "previous_rank": 5,
+      "direction": "up"
+    },
+    {
+      "license": "Other",
+      "total": 15,
+      "rank": 5,
+      "previous_rank": 3,
+      "direction": "down"
+    },
+    {
+      "license": "CERN-OHL-S-2.0",
+      "total": 10,
+      "rank": 6,
+      "previous_rank": 6,
+      "direction": "same"
+    },
+    {
+      "license": "CC BY",
+      "total": 9,
+      "rank": 7,
+      "previous_rank": 7,
+      "direction": "same"
+    },
+    {
+      "license": "GPL-3.0-only",
+      "total": 9,
+      "rank": 8,
+      "previous_rank": 9,
+      "direction": "up"
+    },
+    {
+      "license": "CC0-1.0",
+      "total": 7,
+      "rank": 9,
+      "previous_rank": 8,
+      "direction": "down"
+    },
+    {
+      "license": "CERN-OHL-P-2.0",
+      "total": 5,
+      "rank": 10,
+      "previous_rank": 11,
+      "direction": "up"
+    },
+    {
+      "license": "GPL",
+      "total": 4,
+      "rank": 11,
+      "previous_rank": 10,
+      "direction": "down"
+    },
+    {
+      "license": "CERN-OHL-W-2.0",
+      "total": 3,
+      "rank": 12,
+      "previous_rank": 13,
+      "direction": "up"
+    },
+    {
+      "license": "CC 0",
+      "total": 1,
+      "rank": 13,
+      "previous_rank": 12,
+      "direction": "down"
+    }
+  ],
+  "2019": [
+    {
+      "license": "CC BY-SA",
+      "total": 90,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "Other",
+      "total": 32,
+      "rank": 2,
+      "previous_rank": 2,
+      "direction": "same"
+    },
+    {
+      "license": "CC BY",
+      "total": 11,
+      "rank": 3,
+      "previous_rank": 3,
+      "direction": "same"
+    },
+    {
+      "license": "CC 0",
+      "total": 2,
+      "rank": 4
+    }
+  ],
+  "2018": [
+    {
+      "license": "CC BY-SA",
+      "total": 62,
+      "rank": 1,
+      "previous_rank": 2,
+      "direction": "up"
+    },
+    {
+      "license": "Other",
+      "total": 38,
+      "rank": 2,
+      "previous_rank": 1,
+      "direction": "down"
+    },
+    {
+      "license": "CC BY",
+      "total": 2,
+      "rank": 3,
+      "previous_rank": 3,
+      "direction": "same"
+    }
+  ],
+  "2017": [
+    {
+      "license": "Other",
+      "total": 22,
+      "rank": 1,
+      "previous_rank": 2,
+      "direction": "up"
+    },
+    {
+      "license": "CC BY-SA",
+      "total": 20,
+      "rank": 2,
+      "previous_rank": 1,
+      "direction": "down"
+    },
+    {
+      "license": "CC BY",
+      "total": 5,
+      "rank": 3,
+      "previous_rank": 3,
+      "direction": "same"
+    }
+  ],
+  "2016": [
+    {
+      "license": "CC BY-SA",
+      "total": 60,
+      "rank": 1
+    },
+    {
+      "license": "Other",
+      "total": 23,
+      "rank": 2
+    },
+    {
+      "license": "CC BY",
+      "total": 4,
+      "rank": 3
+    }
+  ]
+}

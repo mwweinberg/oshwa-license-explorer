@@ -1,0 +1,76 @@
+year,license,total,rank,previous_rank,direction
+2025,CC-BY-SA-4.0,57,1,1,same
+2025,CC BY-SA,49,2,2,same
+2025,CC-BY-4.0,42,3,3,same
+2025,GPL-3.0-or-later,23,4,4,same
+2025,Other,21,5,5,same
+2025,CERN-OHL-P-2.0,17,6,10,up
+2025,CERN-OHL-S-2.0,13,7,6,down
+2025,GPL-3.0-only,7,8,8,same
+2025,CERN-OHL-W-2.0,6,9,12,up
+2025,CC 0,4,10,13,up
+2025,MIT,4,11,,
+2025,CC BY,3,12,7,down
+2025,GPL,3,13,11,down
+2025,CC0-1.0,2,14,9,down
+2020,CC BY-SA,844,1,1,same
+2020,CC BY,60,2,3,up
+2020,Other,44,3,2,down
+2020,CC 0,8,4,4,same
+2022,CC BY-SA,85,1,1,same
+2022,CC-BY-SA-4.0,41,2,,
+2022,CC-BY-4.0,28,3,,
+2022,Other,23,4,2,down
+2022,CERN-OHL-S-2.0,14,5,5,same
+2022,CC BY,9,6,3,down
+2022,CERN-OHL-P-2.0,6,7,,
+2022,GPL-3.0-or-later,6,8,,
+2022,CERN-OHL-W-2.0,5,9,6,down
+2022,CC0-1.0,4,10,,
+2022,GPL,3,11,,
+2022,GPL-3.0-only,2,12,,
+2021,CC BY-SA,311,1,1,same
+2021,Other,39,2,3,up
+2021,CC BY,32,3,2,down
+2021,CC 0,7,4,4,same
+2021,CERN-OHL-S-2.0,2,5,,
+2021,CERN-OHL-W-2.0,1,6,,
+2023,CC BY-SA,485,1,1,same
+2023,CC-BY-SA-4.0,55,2,2,same
+2023,Other,33,3,4,up
+2023,CC-BY-4.0,25,4,3,down
+2023,GPL-3.0-or-later,17,5,8,up
+2023,CERN-OHL-S-2.0,13,6,5,down
+2023,CC BY,10,7,6,down
+2023,CC0-1.0,8,8,10,up
+2023,GPL-3.0-only,7,9,12,up
+2023,GPL,6,10,11,up
+2023,CERN-OHL-P-2.0,6,11,7,down
+2023,CC 0,6,12,,
+2023,CERN-OHL-W-2.0,1,13,9,down
+2024,CC-BY-SA-4.0,134,1,2,up
+2024,CC BY-SA,90,2,1,down
+2024,CC-BY-4.0,17,3,4,up
+2024,GPL-3.0-or-later,16,4,5,up
+2024,Other,15,5,3,down
+2024,CERN-OHL-S-2.0,10,6,6,same
+2024,CC BY,9,7,7,same
+2024,GPL-3.0-only,9,8,9,up
+2024,CC0-1.0,7,9,8,down
+2024,CERN-OHL-P-2.0,5,10,11,up
+2024,GPL,4,11,10,down
+2024,CERN-OHL-W-2.0,3,12,13,up
+2024,CC 0,1,13,12,down
+2019,CC BY-SA,90,1,1,same
+2019,Other,32,2,2,same
+2019,CC BY,11,3,3,same
+2019,CC 0,2,4,,
+2018,CC BY-SA,62,1,2,up
+2018,Other,38,2,1,down
+2018,CC BY,2,3,3,same
+2017,Other,22,1,2,up
+2017,CC BY-SA,20,2,1,down
+2017,CC BY,5,3,3,same
+2016,CC BY-SA,60,1,,
+2016,Other,23,2,,
+2016,CC BY,4,3,,

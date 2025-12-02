@@ -1,0 +1,94 @@
+year,license,total,rank,previous_rank,direction
+2025,MIT,89,1,1,same
+2025,GPL-3.0-or-later,39,2,2,same
+2025,No software,38,3,3,same
+2025,GPL-3.0-only,17,4,6,up
+2025,CC-BY-SA-4.0,17,5,4,down
+2025,GPL,16,6,7,up
+2025,Apache,8,7,5,down
+2025,Other,8,8,8,same
+2025,CC-BY-4.0,5,9,10,up
+2025,CERN-OHL-S-2.0,5,10,11,up
+2025,LGPL,3,11,12,up
+2025,CERN-OHL-P-2.0,3,12,9,down
+2025,CERN-OHL-W-2.0,3,13,14,up
+2020,MIT,708,1,3,up
+2020,No software,147,2,2,same
+2020,GPL,58,3,1,down
+2020,Other,25,4,5,up
+2020,LGPL,14,5,6,up
+2020,Apache,4,6,4,down
+2022,MIT,98,1,1,same
+2022,No software,38,2,3,up
+2022,GPL-3.0-or-later,23,3,,
+2022,GPL,20,4,2,down
+2022,GPL-3.0-only,9,5,,
+2022,Other,9,6,4,down
+2022,CC-BY-SA-4.0,8,7,,
+2022,CERN-OHL-S-2.0,7,8,8,same
+2022,Apache,4,9,5,down
+2022,CERN-OHL-W-2.0,3,10,,
+2022,CERN-OHL-P-2.0,2,11,,
+2022,CC-BY-4.0,2,12,,
+2022,LGPL,2,13,6,down
+2022,CC0-1.0,1,14,,
+2021,MIT,232,1,1,same
+2021,GPL,67,2,3,up
+2021,No software,60,3,2,down
+2021,Other,14,4,4,same
+2021,Apache,10,5,6,up
+2021,LGPL,7,6,5,down
+2021,Mozilla,1,7,,
+2021,CERN-OHL-S-2.0,1,8,,
+2023,MIT,401,1,1,same
+2023,No software,114,2,2,same
+2023,GPL,68,3,4,up
+2023,GPL-3.0-or-later,32,4,3,down
+2023,Apache,14,5,9,up
+2023,Other,12,6,6,same
+2023,GPL-3.0-only,9,7,5,down
+2023,CERN-OHL-S-2.0,7,8,8,same
+2023,CC-BY-SA-4.0,6,9,7,down
+2023,CC-BY-4.0,4,10,12,up
+2023,CERN-OHL-P-2.0,2,11,11,same
+2023,CERN-OHL-W-2.0,1,12,10,down
+2023,CC0-1.0,1,13,14,up
+2023,LGPL,1,14,13,down
+2024,MIT,103,1,1,same
+2024,GPL-3.0-or-later,71,2,4,up
+2024,No software,51,3,2,down
+2024,CC-BY-SA-4.0,43,4,9,up
+2024,Apache,10,5,5,same
+2024,GPL-3.0-only,10,6,7,up
+2024,GPL,10,7,3,down
+2024,Other,6,8,6,down
+2024,CERN-OHL-P-2.0,4,9,11,up
+2024,CC-BY-4.0,4,10,10,same
+2024,CERN-OHL-S-2.0,3,11,8,down
+2024,LGPL,2,12,14,up
+2024,Mozilla,2,13,,
+2024,CERN-OHL-W-2.0,1,14,12,down
+2019,GPL,68,1,3,up
+2019,No software,35,2,2,same
+2019,MIT,16,3,4,up
+2019,Apache,8,4,6,up
+2019,Other,5,5,1,down
+2019,LGPL,3,6,5,down
+2018,Other,35,1,1,same
+2018,No software,30,2,2,same
+2018,GPL,22,3,3,same
+2018,MIT,6,4,4,same
+2018,LGPL,5,5,,
+2018,Apache,2,6,5,down
+2018,GPL-3.0-only,2,7,,
+2017,Other,21,1,1,same
+2017,No software,10,2,4,up
+2017,GPL,8,3,2,down
+2017,MIT,7,4,3,down
+2017,Apache,1,5,5,same
+2016,Other,42,1,,
+2016,GPL,21,2,,
+2016,MIT,13,3,,
+2016,No software,7,4,,
+2016,Apache,2,5,,
+2016,LGPL,2,6,,

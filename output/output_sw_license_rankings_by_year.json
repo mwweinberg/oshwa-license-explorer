@@ -1,0 +1,637 @@
+{
+  "2025": [
+    {
+      "license": "MIT",
+      "total": 89,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "GPL-3.0-or-later",
+      "total": 39,
+      "rank": 2,
+      "previous_rank": 2,
+      "direction": "same"
+    },
+    {
+      "license": "No software",
+      "total": 38,
+      "rank": 3,
+      "previous_rank": 3,
+      "direction": "same"
+    },
+    {
+      "license": "GPL-3.0-only",
+      "total": 17,
+      "rank": 4,
+      "previous_rank": 6,
+      "direction": "up"
+    },
+    {
+      "license": "CC-BY-SA-4.0",
+      "total": 17,
+      "rank": 5,
+      "previous_rank": 4,
+      "direction": "down"
+    },
+    {
+      "license": "GPL",
+      "total": 16,
+      "rank": 6,
+      "previous_rank": 7,
+      "direction": "up"
+    },
+    {
+      "license": "Apache",
+      "total": 8,
+      "rank": 7,
+      "previous_rank": 5,
+      "direction": "down"
+    },
+    {
+      "license": "Other",
+      "total": 8,
+      "rank": 8,
+      "previous_rank": 8,
+      "direction": "same"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "total": 5,
+      "rank": 9,
+      "previous_rank": 10,
+      "direction": "up"
+    },
+    {
+      "license": "CERN-OHL-S-2.0",
+      "total": 5,
+      "rank": 10,
+      "previous_rank": 11,
+      "direction": "up"
+    },
+    {
+      "license": "LGPL",
+      "total": 3,
+      "rank": 11,
+      "previous_rank": 12,
+      "direction": "up"
+    },
+    {
+      "license": "CERN-OHL-P-2.0",
+      "total": 3,
+      "rank": 12,
+      "previous_rank": 9,
+      "direction": "down"
+    },
+    {
+      "license": "CERN-OHL-W-2.0",
+      "total": 3,
+      "rank": 13,
+      "previous_rank": 14,
+      "direction": "up"
+    }
+  ],
+  "2020": [
+    {
+      "license": "MIT",
+      "total": 708,
+      "rank": 1,
+      "previous_rank": 3,
+      "direction": "up"
+    },
+    {
+      "license": "No software",
+      "total": 147,
+      "rank": 2,
+      "previous_rank": 2,
+      "direction": "same"
+    },
+    {
+      "license": "GPL",
+      "total": 58,
+      "rank": 3,
+      "previous_rank": 1,
+      "direction": "down"
+    },
+    {
+      "license": "Other",
+      "total": 25,
+      "rank": 4,
+      "previous_rank": 5,
+      "direction": "up"
+    },
+    {
+      "license": "LGPL",
+      "total": 14,
+      "rank": 5,
+      "previous_rank": 6,
+      "direction": "up"
+    },
+    {
+      "license": "Apache",
+      "total": 4,
+      "rank": 6,
+      "previous_rank": 4,
+      "direction": "down"
+    }
+  ],
+  "2022": [
+    {
+      "license": "MIT",
+      "total": 98,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "No software",
+      "total": 38,
+      "rank": 2,
+      "previous_rank": 3,
+      "direction": "up"
+    },
+    {
+      "license": "GPL-3.0-or-later",
+      "total": 23,
+      "rank": 3
+    },
+    {
+      "license": "GPL",
+      "total": 20,
+      "rank": 4,
+      "previous_rank": 2,
+      "direction": "down"
+    },
+    {
+      "license": "GPL-3.0-only",
+      "total": 9,
+      "rank": 5
+    },
+    {
+      "license": "Other",
+      "total": 9,
+      "rank": 6,
+      "previous_rank": 4,
+      "direction": "down"
+    },
+    {
+      "license": "CC-BY-SA-4.0",
+      "total": 8,
+      "rank": 7
+    },
+    {
+      "license": "CERN-OHL-S-2.0",
+      "total": 7,
+      "rank": 8,
+      "previous_rank": 8,
+      "direction": "same"
+    },
+    {
+      "license": "Apache",
+      "total": 4,
+      "rank": 9,
+      "previous_rank": 5,
+      "direction": "down"
+    },
+    {
+      "license": "CERN-OHL-W-2.0",
+      "total": 3,
+      "rank": 10
+    },
+    {
+      "license": "CERN-OHL-P-2.0",
+      "total": 2,
+      "rank": 11
+    },
+    {
+      "license": "CC-BY-4.0",
+      "total": 2,
+      "rank": 12
+    },
+    {
+      "license": "LGPL",
+      "total": 2,
+      "rank": 13,
+      "previous_rank": 6,
+      "direction": "down"
+    },
+    {
+      "license": "CC0-1.0",
+      "total": 1,
+      "rank": 14
+    }
+  ],
+  "2021": [
+    {
+      "license": "MIT",
+      "total": 232,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "GPL",
+      "total": 67,
+      "rank": 2,
+      "previous_rank": 3,
+      "direction": "up"
+    },
+    {
+      "license": "No software",
+      "total": 60,
+      "rank": 3,
+      "previous_rank": 2,
+      "direction": "down"
+    },
+    {
+      "license": "Other",
+      "total": 14,
+      "rank": 4,
+      "previous_rank": 4,
+      "direction": "same"
+    },
+    {
+      "license": "Apache",
+      "total": 10,
+      "rank": 5,
+      "previous_rank": 6,
+      "direction": "up"
+    },
+    {
+      "license": "LGPL",
+      "total": 7,
+      "rank": 6,
+      "previous_rank": 5,
+      "direction": "down"
+    },
+    {
+      "license": "Mozilla",
+      "total": 1,
+      "rank": 7
+    },
+    {
+      "license": "CERN-OHL-S-2.0",
+      "total": 1,
+      "rank": 8
+    }
+  ],
+  "2023": [
+    {
+      "license": "MIT",
+      "total": 401,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "No software",
+      "total": 114,
+      "rank": 2,
+      "previous_rank": 2,
+      "direction": "same"
+    },
+    {
+      "license": "GPL",
+      "total": 68,
+      "rank": 3,
+      "previous_rank": 4,
+      "direction": "up"
+    },
+    {
+      "license": "GPL-3.0-or-later",
+      "total": 32,
+      "rank": 4,
+      "previous_rank": 3,
+      "direction": "down"
+    },
+    {
+      "license": "Apache",
+      "total": 14,
+      "rank": 5,
+      "previous_rank": 9,
+      "direction": "up"
+    },
+    {
+      "license": "Other",
+      "total": 12,
+      "rank": 6,
+      "previous_rank": 6,
+      "direction": "same"
+    },
+    {
+      "license": "GPL-3.0-only",
+      "total": 9,
+      "rank": 7,
+      "previous_rank": 5,
+      "direction": "down"
+    },
+    {
+      "license": "CERN-OHL-S-2.0",
+      "total": 7,
+      "rank": 8,
+      "previous_rank": 8,
+      "direction": "same"
+    },
+    {
+      "license": "CC-BY-SA-4.0",
+      "total": 6,
+      "rank": 9,
+      "previous_rank": 7,
+      "direction": "down"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "total": 4,
+      "rank": 10,
+      "previous_rank": 12,
+      "direction": "up"
+    },
+    {
+      "license": "CERN-OHL-P-2.0",
+      "total": 2,
+      "rank": 11,
+      "previous_rank": 11,
+      "direction": "same"
+    },
+    {
+      "license": "CERN-OHL-W-2.0",
+      "total": 1,
+      "rank": 12,
+      "previous_rank": 10,
+      "direction": "down"
+    },
+    {
+      "license": "CC0-1.0",
+      "total": 1,
+      "rank": 13,
+      "previous_rank": 14,
+      "direction": "up"
+    },
+    {
+      "license": "LGPL",
+      "total": 1,
+      "rank": 14,
+      "previous_rank": 13,
+      "direction": "down"
+    }
+  ],
+  "2024": [
+    {
+      "license": "MIT",
+      "total": 103,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "GPL-3.0-or-later",
+      "total": 71,
+      "rank": 2,
+      "previous_rank": 4,
+      "direction": "up"
+    },
+    {
+      "license": "No software",
+      "total": 51,
+      "rank": 3,
+      "previous_rank": 2,
+      "direction": "down"
+    },
+    {
+      "license": "CC-BY-SA-4.0",
+      "total": 43,
+      "rank": 4,
+      "previous_rank": 9,
+      "direction": "up"
+    },
+    {
+      "license": "Apache",
+      "total": 10,
+      "rank": 5,
+      "previous_rank": 5,
+      "direction": "same"
+    },
+    {
+      "license": "GPL-3.0-only",
+      "total": 10,
+      "rank": 6,
+      "previous_rank": 7,
+      "direction": "up"
+    },
+    {
+      "license": "GPL",
+      "total": 10,
+      "rank": 7,
+      "previous_rank": 3,
+      "direction": "down"
+    },
+    {
+      "license": "Other",
+      "total": 6,
+      "rank": 8,
+      "previous_rank": 6,
+      "direction": "down"
+    },
+    {
+      "license": "CERN-OHL-P-2.0",
+      "total": 4,
+      "rank": 9,
+      "previous_rank": 11,
+      "direction": "up"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "total": 4,
+      "rank": 10,
+      "previous_rank": 10,
+      "direction": "same"
+    },
+    {
+      "license": "CERN-OHL-S-2.0",
+      "total": 3,
+      "rank": 11,
+      "previous_rank": 8,
+      "direction": "down"
+    },
+    {
+      "license": "LGPL",
+      "total": 2,
+      "rank": 12,
+      "previous_rank": 14,
+      "direction": "up"
+    },
+    {
+      "license": "Mozilla",
+      "total": 2,
+      "rank": 13
+    },
+    {
+      "license": "CERN-OHL-W-2.0",
+      "total": 1,
+      "rank": 14,
+      "previous_rank": 12,
+      "direction": "down"
+    }
+  ],
+  "2019": [
+    {
+      "license": "GPL",
+      "total": 68,
+      "rank": 1,
+      "previous_rank": 3,
+      "direction": "up"
+    },
+    {
+      "license": "No software",
+      "total": 35,
+      "rank": 2,
+      "previous_rank": 2,
+      "direction": "same"
+    },
+    {
+      "license": "MIT",
+      "total": 16,
+      "rank": 3,
+      "previous_rank": 4,
+      "direction": "up"
+    },
+    {
+      "license": "Apache",
+      "total": 8,
+      "rank": 4,
+      "previous_rank": 6,
+      "direction": "up"
+    },
+    {
+      "license": "Other",
+      "total": 5,
+      "rank": 5,
+      "previous_rank": 1,
+      "direction": "down"
+    },
+    {
+      "license": "LGPL",
+      "total": 3,
+      "rank": 6,
+      "previous_rank": 5,
+      "direction": "down"
+    }
+  ],
+  "2018": [
+    {
+      "license": "Other",
+      "total": 35,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "No software",
+      "total": 30,
+      "rank": 2,
+      "previous_rank": 2,
+      "direction": "same"
+    },
+    {
+      "license": "GPL",
+      "total": 22,
+      "rank": 3,
+      "previous_rank": 3,
+      "direction": "same"
+    },
+    {
+      "license": "MIT",
+      "total": 6,
+      "rank": 4,
+      "previous_rank": 4,
+      "direction": "same"
+    },
+    {
+      "license": "LGPL",
+      "total": 5,
+      "rank": 5
+    },
+    {
+      "license": "Apache",
+      "total": 2,
+      "rank": 6,
+      "previous_rank": 5,
+      "direction": "down"
+    },
+    {
+      "license": "GPL-3.0-only",
+      "total": 2,
+      "rank": 7
+    }
+  ],
+  "2017": [
+    {
+      "license": "Other",
+      "total": 21,
+      "rank": 1,
+      "previous_rank": 1,
+      "direction": "same"
+    },
+    {
+      "license": "No software",
+      "total": 10,
+      "rank": 2,
+      "previous_rank": 4,
+      "direction": "up"
+    },
+    {
+      "license": "GPL",
+      "total": 8,
+      "rank": 3,
+      "previous_rank": 2,
+      "direction": "down"
+    },
+    {
+      "license": "MIT",
+      "total": 7,
+      "rank": 4,
+      "previous_rank": 3,
+      "direction": "down"
+    },
+    {
+      "license": "Apache",
+      "total": 1,
+      "rank": 5,
+      "previous_rank": 5,
+      "direction": "same"
+    }
+  ],
+  "2016": [
+    {
+      "license": "Other",
+      "total": 42,
+      "rank": 1
+    },
+    {
+      "license": "GPL",
+      "total": 21,
+      "rank": 2
+    },
+    {
+      "license": "MIT",
+      "total": 13,
+      "rank": 3
+    },
+    {
+      "license": "No software",
+      "total": 7,
+      "rank": 4
+    },
+    {
+      "license": "Apache",
+      "total": 2,
+      "rank": 5
+    },
+    {
+      "license": "LGPL",
+      "total": 2,
+      "rank": 6
+    }
+  ]
+}
